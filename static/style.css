@@ -4,7 +4,6 @@
     padding: 0;
     box-sizing: border-box;
 }
-
 body {
     font-family: Inter, Segoe UI, sans-serif;
     background: radial-gradient(circle at top left, #0f172a, #020617);
@@ -23,7 +22,6 @@ body {
     padding: 40px;
     box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
 }
-
 /* ---------------- Titles ---------------- */
 h1 {
     text-align: center;
@@ -120,3 +118,4 @@ a:hover {
     transform: translateY(-2px);
     box-shadow: 0 8px 20px rgba(99, 101, 241, 0.072);
 }
+/app.css
